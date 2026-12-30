@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+
+# Data and models: never in git (download script or Git LFS)
+data/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+checkpoints/
+runs/
+wandb/
+mlruns/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Node
+node_modules/
+dist/
+
+# Confidential: never commit documents, data or trained weights
+data/
+Data/
+*.png
+*.jpg
+*.jpeg
+*.pdf
+*.onnx
+request.json
+result.json
